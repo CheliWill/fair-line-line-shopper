@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: fair-line-line-shopper-api
+    env: python
+    region: oregon
+    plan: free
+    buildCommand: ""
+    startCommand: python3 app.py
+    autoDeploy: false
+    envVars:
+      - key: ODDS_API_KEY
+        sync: false
+      - key: CACHE_TTL_SECONDS
+        value: "300"
